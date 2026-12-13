@@ -314,8 +314,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/JakubMelka/PDF4QT.git",
-                    "tag": "v1.7.0.0",
-                    "commit": "3e50f636551907db3f018e99748fe7daa56ff497"
+                    "tag": "v1.7.2.0",
+                    "commit": "a609e3fd055e4a3778c24927d617143a86598a3c"
                 }
             ]
         }
